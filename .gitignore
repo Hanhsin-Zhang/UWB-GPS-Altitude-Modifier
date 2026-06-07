@@ -1,0 +1,15 @@
+# Arduino build files
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+
+# VSCode/Arduino IDE 2.x workspace files
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
